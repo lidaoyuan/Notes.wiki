@@ -1,5 +1,7 @@
+```
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
+
 NS_ASSUME_NONNULL_BEGIN
 
 @interface ScanImageORCode : NSObject
@@ -14,9 +16,9 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 NS_ASSUME_NONNULL_END
+```
 
-
-
+```
 #import "ScanImageORCode.h"
 #import <CoreImage/CoreImage.h>
 @implementation ScanImageORCode
@@ -46,3 +48,4 @@ NS_ASSUME_NONNULL_END
     return message;
 }
 @end
+```
