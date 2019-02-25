@@ -1,5 +1,4 @@
 # Family: Copperplate
-
 Font: Copperplate-Light
 
 Font: Copperplate
@@ -9,15 +8,19 @@ Font: Copperplate-Bold
 # Family: Heiti SC
 
 # Family: Iowan Old Style
-
 Font: IowanOldStyle-Italic
+
 Font: IowanOldStyle-Roman
+
 Font: IowanOldStyle-BoldItalic
+
 Font: IowanOldStyle-Bold
 
 # Family: Kohinoor Telugu
 Font: KohinoorTelugu-Regular
+
 Font: KohinoorTelugu-Medium
+
 Font: KohinoorTelugu-Light
 
 # Family: Thonburi
