@@ -353,52 +353,75 @@ Font: BradleyHandITCTT-Bold
 
 # Family: PingFang HK
 Font: PingFangHK-Ultralight
+
 Font: PingFangHK-Semibold
+
 Font: PingFangHK-Thin
+
 Font: PingFangHK-Light
+
 Font: PingFangHK-Regular
+
 Font: PingFangHK-Medium
 
 # Family: Trebuchet MS
 Font: Trebuchet-BoldItalic
+
 Font: TrebuchetMS
+
 Font: TrebuchetMS-Bold
+
 Font: TrebuchetMS-Italic
 
 # Family: Helvetica
 Font: Helvetica-Bold
+
 Font: Helvetica
+
 Font: Helvetica-LightOblique
+
 Font: Helvetica-Oblique
+
 Font: Helvetica-BoldOblique
+
 Font: Helvetica-Light
 
 # Family: Courier
 Font: Courier-BoldOblique
+
 Font: CourierFont: Courier-Bold
+
 Font: Courier-Oblique
 
 # Family: Cochin
 Font: Cochin-Bold
+
 Font: Cochin
+
 Font: Cochin-Italic
+
 Font: Cochin-BoldItalic
 
 # Family: Hiragino Mincho ProN
 Font: HiraMinProN-W6
+
 Font: HiraMinProN-W3
 
 # Family: Devanagari Sangam MN
 Font: DevanagariSangamMN
+
 Font: DevanagariSangamMN-Bold
 
 # Family: Oriya Sangam MN
 Font: OriyaSangamMN
+
 Font: OriyaSangamMN-Bold
 
 # Family: Snell Roundhand
 Font: SnellRoundhand-Bold
+
 Font: SnellRoundhand
+
 Font: SnellRoundhand-Black
 
 # Family: Zapf Dingbats
@@ -406,43 +429,70 @@ Font: ZapfDingbatsITC
 
 # Family: Bodoni 72
 Font: BodoniSvtyTwoITCTT-Bold
+
 Font: BodoniSvtyTwoITCTT-Book
+
 Font: BodoniSvtyTwoITCTT-BookIta
 
 # Family: Verdana
 Font: Verdana-Italic
+
 Font: Verdana-BoldItalic
+
 Font: Verdana
+
 Font: Verdana-Bold
 
 # Family: American Typewriter
+
 Font: AmericanTypewriter-CondensedLight
+
 Font: AmericanTypewriter
+
 Font: AmericanTypewriter-CondensedBold
+
 Font: AmericanTypewriter-Light
+
 Font: AmericanTypewriter-Bold
+
 Font: AmericanTypewriter-Condensed
 
 # Family: Avenir Next
 Font: AvenirNext-UltraLight
+
 Font: AvenirNext-UltraLightItalic
+
 Font: AvenirNext-Bold
+
 Font: AvenirNext-BoldItalic
+
 Font: AvenirNext-DemiBold
+
 Font: AvenirNext-DemiBoldItalic
+
 Font: AvenirNext-Medium
+
 Font: AvenirNext-HeavyItalic
+
 Font: AvenirNext-Heavy
+
 Font: AvenirNext-Italic
+
 Font: AvenirNext-Regular
+
 Font: AvenirNext-MediumItalic
 
 # Family: Baskerville
 Font: Baskerville-Italic
+
 Font: Baskerville-SemiBold
+
 Font: Baskerville-BoldItalic
+
 Font: Baskerville-SemiBoldItalic
+
 Font: Baskerville-Bold
+
 Font: Baskerville
 
 # Family: Khmer Sangam MN
@@ -450,7 +500,9 @@ Font: KhmerSangamMN
 
 # Family: Didot
 Font: Didot-Italic
+
 Font: Didot-Bold
+
 Font: Didot
 
 # Family: Savoye LET
@@ -464,8 +516,11 @@ Font: Symbol
 
 # Family: Menlo
 Font: Menlo-Italic
+
 Font: Menlo-Bold
+
 Font: Menlo-Regular
+
 Font: Menlo-BoldItalic
 
 # Family: Bodoni 72 Smallcaps
@@ -473,23 +528,33 @@ Font: BodoniSvtyTwoSCITCTT-Book
 
 # Family: Papyrus
 Font: Papyrus
+
 Font: Papyrus-Condensed
 
 # Family: Hiragino Sans
+
 Font: HiraginoSans-W3
+
 Font: HiraginoSans-W6
 
 # Family: PingFang SC
 Font: PingFangSC-Ultralight
+
 Font: PingFangSC-Regular
+
 Font: PingFangSC-Semibold
+
 Font: PingFangSC-Thin
+
 Font: PingFangSC-Light
+
 Font: PingFangSC-Medium
 
 # Family: Euphemia UCAS
 Font: EuphemiaUCAS-Italic
+
 Font: EuphemiaUCAS
+
 Font: EuphemiaUCAS-Bold
 
 # Family: Telugu Sangam MN
@@ -501,6 +566,8 @@ Font: Zapfino
 
 # Family: Bodoni 72 Oldstyle
 Font: BodoniSvtyTwoOSITCTT-Book
+
 Font: BodoniSvtyTwoOSITCTT-Bold
+
 Font: BodoniSvtyTwoOSITCTT-BookIt
 
