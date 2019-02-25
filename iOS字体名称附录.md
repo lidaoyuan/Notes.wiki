@@ -25,88 +25,139 @@ Font: KohinoorTelugu-Light
 
 # Family: Thonburi
 Font: Thonburi
+
 Font: Thonburi-Bold
+
 Font: Thonburi-Light
 
 # Family: Heiti TC
 
 # Family: Courier New
 Font: CourierNewPS-BoldMT
+
 Font: CourierNewPS-ItalicMT
+
 Font: CourierNewPSMT
+
 Font: CourierNewPS-BoldItalicMT
 
 # Family: Gill Sans
 Font: GillSans-Italic
+
 Font: GillSans-Bold
+
 Font: GillSans-BoldItalic
+
 Font: GillSans-LightItalic
+
 Font: GillSansFont: GillSans-Light
+
 Font: GillSans-SemiBold
+
 Font: GillSans-SemiBoldItalic
+
 Font: GillSans-UltraBold
 
 # Family: Apple SD Gothic Neo
 Font: AppleSDGothicNeo-Bold
+
 Font: AppleSDGothicNeo-Thin
+
 Font: AppleSDGothicNeo-UltraLight
+
 Font: AppleSDGothicNeo-Regular
+
 Font: AppleSDGothicNeo-Light
+
 Font: AppleSDGothicNeo-Medium
+
 Font: AppleSDGothicNeo-SemiBold
 
 # Family: Marker Felt
 Font: MarkerFelt-Thin
+
 Font: MarkerFelt-Wide
 
 # Family: Avenir Next Condensed
 Font: AvenirNextCondensed-BoldItalic
+
 Font: AvenirNextCondensed-Heavy
+
 Font: AvenirNextCondensed-Medium
+
 Font: AvenirNextCondensed-Regular
+
 Font: AvenirNextCondensed-HeavyItalic
+
 Font: AvenirNextCondensed-MediumItalic
+
 Font: AvenirNextCondensed-Italic
+
 Font: AvenirNextCondensed-UltraLightItalic
+
 Font: AvenirNextCondensed-UltraLight
+
 Font: AvenirNextCondensed-DemiBold
+
 Font: AvenirNextCondensed-Bold
+
 Font: AvenirNextCondensed-DemiBoldItalic
 
 # Family: Tamil Sangam MN
 Font: TamilSangamMN
+
 Font: TamilSangamMN-Bold
 
 # Family: Helvetica Neue
 Font: HelveticaNeue-Italic
+
 Font: HelveticaNeue-Bold
+
 Font: HelveticaNeue-UltraLight
+
 Font: HelveticaNeue-CondensedBlack
+
 Font: HelveticaNeue-BoldItalic
+
 Font: HelveticaNeue-CondensedBold
+
 Font: HelveticaNeue-Medium
+
 Font: HelveticaNeue-Light
+
 Font: HelveticaNeue-Thin
+
 Font: HelveticaNeue-ThinItalic
+
 Font: HelveticaNeue-LightItalic
+
 Font: HelveticaNeue-UltraLightItalic
+
 Font: HelveticaNeue-MediumItalic
 Font: HelveticaNeue
 
+
 # Family: Gurmukhi MN
 Font: GurmukhiMN-Bold
+
 Font: GurmukhiMN
 
 # Family: Times New Roman
 Font: TimesNewRomanPSMT
+
 Font: TimesNewRomanPS-BoldItalicMT
+
 Font: TimesNewRomanPS-ItalicMT
+
 Font: TimesNewRomanPS-BoldMT
 
 # Family: Georgia
 Font: Georgia-BoldItalic
+
 Font: Georgia
+
 Font: Georgia-Italic
+
 Font: Georgia-Bold
 
 # Family: Apple Color Emoji
@@ -117,66 +168,97 @@ Font: ArialRoundedMTBold
 
 Family: Kailasa
 Font: Kailasa-Bold
+
 Font: Kailasa
 
 # Family: Kohinoor Devanagari
 Font: KohinoorDevanagari-Light
+
 Font: KohinoorDevanagari-Regular
+
 Font: KohinoorDevanagari-Semibold
 
 # Family: Kohinoor Bangla
 Font: KohinoorBangla-Semibold
+
 Font: KohinoorBangla-Regular
+
 Font: KohinoorBangla-Light
 
 # Family: Chalkboard SE
 Font: ChalkboardSE-Bold
+
 Font: ChalkboardSE-Light
+
 Font: ChalkboardSE-Regular
 
 # Family: Sinhala Sangam MN
 Font: SinhalaSangamMN-Bold
+
 Font: SinhalaSangamMN
 
 # Family: PingFang TC
 Font: PingFangTC-Medium
+
 Font: PingFangTC-Regular
+
 Font: PingFangTC-Light
+
 Font: PingFangTC-Ultralight
+
 Font: PingFangTC-Semibold
+
 Font: PingFangTC-Thin
 
 # Family: Gujarati Sangam MN
 Font: GujaratiSangamMN-Bold
+
 Font: GujaratiSangamMN
 
 # Family: Damascus
 Font: DamascusLight
+
 Font: DamascusBold
+
 Font: DamascusSemiBold
+
 Font: DamascusMedium
+
 Font: Damascus
 
 # Family: Noteworthy
 Font: Noteworthy-Light
+
 Font: Noteworthy-Bold
 
 # Family: Geeza Pro
 Font: GeezaPro
+
 Font: GeezaPro-Bold
 
 # Family: Avenir
 Font: Avenir-Medium
+
 Font: Avenir-HeavyOblique
+
 Font: Avenir-Book
+
 Font: Avenir-Light
+
 Font: Avenir-Roman
+
 Font: Avenir-BookOblique
+
 Font: Avenir-Black
+
 Font: Avenir-MediumOblique
+
 Font: Avenir-BlackOblique
+
 Font: Avenir-Heavy
+
 Font: Avenir-LightOblique
+
 Font: Avenir-Oblique
 
 # Family: Academy Engraved LET
@@ -187,8 +269,11 @@ Font: DiwanMishafi
 
 # Family: Futura
 Font: Futura-CondensedMedium
+
 Font: Futura-CondensedExtraBold
+
 Font: Futura-Medium
+
 Font: Futura-MediumItalic
 
 Family: Farah
@@ -196,17 +281,23 @@ Font: Farah
 
 # Family: Kannada Sangam MN
 Font: KannadaSangamMN
+
 Font: KannadaSangamMN-Bold
 
 # Family: Arial Hebrew
 Font: ArialHebrew-Bold
+
 Font: ArialHebrew-Light
+
 Font: ArialHebrew
 
 # Family: Arial
 Font: ArialMT
+
 Font: Arial-BoldItalicMT
+
 Font: Arial-BoldMT
+
 Font: Arial-ItalicMT
 
 # Family: Party LET
@@ -217,21 +308,31 @@ Font: Chalkduster
 
 # Family: Hoefler Text
 Font: HoeflerText-Italic
+
 Font: HoeflerText-Regular
+
 Font: HoeflerText-Black
+
 Font: HoeflerText-BlackItalic
 
 # Family: Optima
 Font: Optima-Regular
+
 Font: Optima-ExtraBlack
+
 Font: Optima-BoldItalic
+
 Font: Optima-Italic
+
 Font: Optima-Bold
 
 # Family: Palatino
 Font: Palatino-Bold
+
 Font: Palatino-Roman
+
 Font: Palatino-BoldItalic
+
 Font: Palatino-Italic
 
 # Family: Lao Sangam MN
@@ -239,10 +340,12 @@ Font: LaoSangamMN
 
 # Family: Malayalam Sangam MN
 Font: MalayalamSangamMN-Bold
+
 Font: MalayalamSangamMN
 
 # Family: Al Nile
 Font: AlNile-Bold
+
 Font: AlNile
 
 # Family: Bradley Hand
