@@ -1,6 +1,6 @@
 ```
 - (void)initButton:(UIButton*)btn {
-    float  spacing = 10;//图片和文字的上下间距
+    float  spacing = 10; // 图片和文字的上下间距
     CGSize imageSize = btn.imageView.frame.size;
     CGSize titleSize = btn.titleLabel.frame.size;
     CGSize textSize = [btn.titleLabel.text sizeWithAttributes:@{NSFontAttributeName : btn.titleLabel.font}];
