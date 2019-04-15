@@ -3,7 +3,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface UIImage (ORCode)
+@interface UIImage (QRCode)
 
 /**
  生成二维码图片
@@ -21,7 +21,7 @@ NS_ASSUME_NONNULL_END
 ```
 #import "UIImage+ORCode.h"
 
-@implementation UIImage (ORCode)
+@implementation UIImage (QRCode)
 
 + (UIImage *)QRCodeImageForMessage:(NSString *)message imageSize:(CGFloat)imageSize {
     CIFilter *filter = [CIFilter filterWithName:@"CIQRCodeGenerator"];
